@@ -1,0 +1,13 @@
+date,track,race_number,distance_f,surface,condition,purse,horse,finish_pos,time_seconds
+2026-01-15,Aqueduct,1,6.0,dirt,fast,50000,True North,1,69.20
+2026-01-15,Aqueduct,1,6.0,dirt,fast,50000,Hidden Gem,2,69.41
+2026-01-15,Aqueduct,1,6.0,dirt,fast,50000,Lone Pine,3,70.05
+2026-01-15,Aqueduct,2,7.0,dirt,fast,75000,Quick Step,1,82.40
+2026-01-15,Aqueduct,2,7.0,dirt,fast,75000,Cold Iron,2,82.75
+2026-01-15,Aqueduct,2,7.0,dirt,fast,75000,Sandy Lane,3,83.10
+2026-01-15,Aqueduct,3,8.0,dirt,fast,150000,River King,1,94.80
+2026-01-15,Aqueduct,3,8.0,dirt,fast,150000,Sky Pilot,2,95.20
+2026-01-15,Aqueduct,3,8.0,dirt,fast,150000,Storm Cat,3,95.55
+2026-01-15,Aqueduct,4,5.5,dirt,fast,30000,Fast Eddie,1,64.95
+2026-01-15,Aqueduct,4,5.5,dirt,fast,30000,Bandit,2,65.20
+2026-01-15,Aqueduct,4,5.5,dirt,fast,30000,Mist Walker,3,65.50
